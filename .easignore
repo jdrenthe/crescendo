@@ -1,0 +1,23 @@
+# Ignore Visual Studio files (fixes your locked file issue)
+.vs
+.vscode
+.git
+
+# Node modules and build caches - they will be installed/rebuilt on EAS servers
+node_modules
+.expo
+.expo-shared
+build
+
+# Logs and temp files
+*.log
+*.tmp
+*.lock
+
+# Test folders (not needed for production build)
+__mocks__/
+__tests__/
+
+# Local environment config files if any
+.env
+.env.local
